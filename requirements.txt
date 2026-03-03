@@ -1,0 +1,4 @@
+# Full-Featured Console Todo App - Phase I Dependencies
+# Only external dependency permitted by Constitution v2.0.0
+
+dateparser>=1.2.0
